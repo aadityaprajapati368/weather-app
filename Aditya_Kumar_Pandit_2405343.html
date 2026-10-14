@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to css stylesheet -->
+    <link rel="stylesheet" href="Aditya_Kumar_Pandit_2405343.css">
+    <title>Weather App</title>
+</head>
+<body>
+    <!-- container for weather app -->
+    <div class="container">
+        <!-- Search any city name -->
+        <div class="search">
+            <input type="text" placeholder="Enter City Name">
+            <!-- Button for the weather search -->
+            <button class="search" id="searchBtn">search</button>
+            <a href="weather.php" target="blank"><button class="weather_forecast-button">7Day</button></a>
+        </div>
+
+    
+        <!-- Weather display section -->
+        <div class="weather">
+            <!-- Icon show the current weather -->
+            <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Image" class="weather-img">
+            <!-- show current temperature -->
+            <h1 class="celcius">21°C</h1>
+            <!-- show name of the city -->
+            <h2 class="city">North Dumdum</h2>
+            <p class="description">light rain</p>
+            <!-- show the  current date -->
+            <div class="date" id="id">
+                Monday, 01 January
+            </div>
+
+            <!-- weather details section -->
+            <div class="detail">
+                <!-- Column for show humidity -->
+                <div class="col">
+            
+                    <div class="humidity">
+                        <!-- show humidity percentage -->
+                        <p class="humidityP">77%</p>
+                        <!-- Label for humidity -->
+                        <p>humidity</p>
+                    </div>
+                </div>
+
+                <!-- Column for showing pressure -->
+                <div class="col">
+                    <div class="pressure">
+                        <!-- show atmospheric pressure -->
+                        <p class="pressureP">1016 hPa</p>
+                        <!-- Label for pressure -->
+                        <p>pressure</p>
+                    </div>
+                </div>
+                
+                <!-- Column for showing wind speed -->
+                <div class="col">
+                   
+                    <div class="wind">
+                        <!-- show wind speed -->
+                        <p class="windS">0 km/h</p>
+                        <!-- Label for wind speed -->
+                        <p>wind</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer with copyright information -->
+    <footer>
+        <p>&copy; 2024 Aditya Kumar Pandit | University ID: 2405343</p>
+    </footer>
+
+    
+    <!-- link javascript -->
+    <script src="Aditya_Kumar_Pandit_2405343.js"></script>
+</body>
+</html> 
